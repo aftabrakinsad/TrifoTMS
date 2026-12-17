@@ -21,13 +21,13 @@
   
   <tr>
     <td><a href="https://github.com/aftabrakinsad">RAKIN SAD AFTAB</a></td>
-    <td>20-41991-1</td>
+    <td>XX-XXXXX-X</td>
     <td align="center">C</td>
   </tr>
   
   <tr>
     <td><a href="https://github.com/SAZZAD-HT">SAZZAD HOSSAIN TASNIM</a></td>
-    <td>20-43045-1</td>
+    <td>XX-XXXXX-X</td>
     <td align="center">C</td>
   </tr>
 </table>

@@ -24,11 +24,11 @@
                 admins.Add(new Admin()
                 {
                     ID = i,
-                    Name = "rakinsadaftab",
+                    Name = "admin",
                     Email = "xyz@gmail.com",
                     Password = "12345",
                     Phone = "0123455454",
-                    Address = "Boali"
+                    Address = "Dhaka"
                 });
             }
             context.Admins.AddOrUpdate(admins.ToArray());
